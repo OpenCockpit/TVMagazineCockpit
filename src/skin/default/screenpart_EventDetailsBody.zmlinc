@@ -1,0 +1,73 @@
+# the details of a broadcast: the picon; right of it the title, the subtitle and the duration; the picture of the broadcast at the
+# end; the description under them
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: [100, 30, "*", 430]
+    rows: [139, 35, "*"]
+    body:
+      - row:
+          # the picon
+          - cell:
+              children:
+                - widget:
+                    alphatest: "on"
+                    name: "picon"
+                    position: "0,0"
+                    scale: "1"
+                    scaleFlags: "scaleCenter"
+                    size: "100,100"
+          - cell: {}
+          # the title, the subtitle, the duration
+          - cell:
+              children:
+                - widget:
+                    font: "$md_title_large"
+                    name: "title"
+                    position: "0,-1"
+                    size: "e,46"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+                - widget:
+                    font: "$md_body_large"
+                    name: "subtitle"
+                    position: "0,52"
+                    size: "e,40"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+                - widget:
+                    font: "$md_body_large"
+                    name: "duration"
+                    position: "0,99"
+                    size: "300,40"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "1"
+          # the picture of the broadcast
+          - cell:
+              rowspan: 3
+              children:
+                - widget:
+                    alphatest: "blend"
+                    cornerRadius: "$radius_poster"
+                    name: "programpix"
+                    position: "e-400,0"
+                    scaleFlags: "scaleCenter"
+                    size: "400,300"
+      - row:
+          - cell: {colspan: 3}
+      - row:
+          # the description
+          - cell:
+              colspan: 3
+              children:
+                - widget:
+                    font: "$md_body_large"
+                    name: "description"
+                    position: "0,0"
+                    size: "e-4,e"
+                    transparent: "1"
