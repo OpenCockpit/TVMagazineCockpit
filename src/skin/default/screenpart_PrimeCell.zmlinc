@@ -1,5 +1,8 @@
 # the prime time of a channel (a column of TVMagazineCockpit, $index): the picon, the name of the channel and the start time
 # under each other, the poster of the broadcast right of them; its description under them
+- param: {name: "width"}
+- param: {name: "height"}
+- param: {name: "index"}
 - table:
     columns: [5, 110, 190]
     rows: [50, 55, 30, 10, 55]

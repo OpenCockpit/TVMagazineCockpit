@@ -1,11 +1,15 @@
+- param: {name: "width"}
+- param: {name: "height"}
 - for:
     var: "$i"
     range: [0, 5]
     body:
       - xmlinc:
           file: "screenpart_PrimeCell.ymlinc"
-          index: "$i"
           position: "eval($i*$width/6),0"
+          width: "eval($width/6)"
+          height: "206"
+          index: "$i"
 - for:
     var: "$i"
     range: [0, 5]
@@ -24,3 +28,6 @@
           children:
             - xmlinc:
                 file: "screenpart_EventCell.ymlinc"
+                position: "0,0"
+                width: "eval($width/6)"
+                height: "eval(($height-206)/140*140)"
