@@ -20,8 +20,9 @@
       fields:
         - table:
             position: "5,5"
-            columns: [55, 5, 245]
+            columns: [55, 245]
             rows: [134]
+            spacing: "5,0"
             body:
               - row:
                   # the start time, new
@@ -39,7 +40,6 @@
                             font: "$md_title_small_emphasized"
                             flags: RT_HALIGN_LEFT|RT_VALIGN_CENTER
                             value: 9
-                  - cell: {}
                   # the title, the description (as wide as the cell), the country & year
                   - cell:
                       children:
