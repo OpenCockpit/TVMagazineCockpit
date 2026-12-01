@@ -4,10 +4,10 @@
     var: "$i"
     range: [0, 5]
     body:
-      - xmlinc:
-          file: "screenpart_PrimeCell.ymlinc"
-          position: "eval($i*$width/6),0"
-          width: "eval($width/6)"
+      - include:
+          file: "screenpart_PrimeCell"
+          position: "$i*$width/6,0"
+          width: "$width/6"
           height: "206"
           index: "$i"
 - for:
@@ -19,15 +19,15 @@
           enableWrapAround: "1"
           foregroundColorSelected: "$foregroundColorSelected"
           itemCornerRadiusSelected: "$radius_item"
-          position: "eval($i*$width/6),206"
+          position: "$i*$width/6,206"
           render: "Listbox"
           scrollbarMode: "showNever"
-          size: "eval($width/6),eval(($height-206)/140*140)"
+          size: "$width/6,($height-206)/140*140"
           source: "list$i"
           transparent: "1"
           children:
-            - xmlinc:
-                file: "screenpart_EventCell.ymlinc"
+            - include:
+                file: "screenpart_EventCell"
                 position: "0,0"
-                width: "eval($width/6)"
-                height: "eval(($height-206)/140*140)"
+                width: "$width/6"
+                height: "($height-206)/140*140"
