@@ -56,7 +56,6 @@
 			<convert type="ClockToText">Default</convert>
 		</widget>
 		<widget actionButtonsPos="farRight" addon="ScreenButtonsBar" backgroundColor="md_surface_container_high" connection="key_red,key_green,key_yellow,key_blue,key_play,key_previous,key_left,key_info,key_help,key_pvr,key_menu,key_text,VKeyIcon,key_next,key_right,key_0" font="Roboto;26" layoutStyle="fluid" pixmaps="key_red:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_red.png,key_green:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_green.png,key_yellow:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_yellow.png,key_blue:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_blue.png,key_play:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_play.png,key_info:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_info.png,key_help:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_help.png,key_pvr:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_pvr.png,key_menu:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_menu.png,key_text:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_text.png,VKeyIcon:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_text.png,key_previous:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_prev.png,key_next:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_next.png,key_left:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_left.png,key_right:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_right.png,key_0:/usr/lib/enigma2/python/Plugins/Extensions/TVMagazineCockpit/skin/images/buttons/key_0.png" position="30,1027" size="1860,36" spacingActionColorGroups="60" spacingColor="120" spacingPixmapText="10" zPosition="10"/>
-		<widget font="Roboto;20" halign="right" name="day_selector" position="1284,6" size="420,60" transparent="1" valign="center" zPosition="21"/>
 		<widget alphatest="blend" name="picon0" position="35,90" scaleFlags="scaleCenter" size="80,50"/>
 		<widget alphatest="blend" cornerRadius="6" name="programpix0" position="145,90" scaleFlags="scaleCenter" size="190,132"/>
 		<widget font="Roboto;20" foregroundColor="md_key_yellow" name="channel0" position="35,140" size="110,55" transparent="1" valign="center"/>
@@ -189,6 +188,7 @@
 			}
 			</convert>
 		</widget>
+		<widget font="Roboto;20" halign="right" name="day_selector" position="1284,6" size="420,60" transparent="1" valign="center" zPosition="21"/>
 	</screen>
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="EventDetails" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>

@@ -1,33 +1,42 @@
 - param: {name: "width"}
 - param: {name: "height"}
-- for:
-    var: "$i"
-    range: [0, 5]
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
     body:
-      - include:
-          file: "screenpart_PrimeCell"
-          position: "$i*$width/6,0"
-          width: "$width/6"
-          height: "206"
-          index: "$i"
-- for:
-    var: "$i"
-    range: [0, 5]
-    body:
-      - widget:
-          backgroundColorSelected: "$backgroundColorSelected"
-          enableWrapAround: "1"
-          foregroundColorSelected: "$foregroundColorSelected"
-          itemCornerRadiusSelected: "$radius_item"
-          position: "$i*$width/6,206"
-          render: "Listbox"
-          scrollbarMode: "showNever"
-          size: "$width/6,($height-206)/140*140"
-          source: "list$i"
-          transparent: "1"
-          children:
-            - include:
-                file: "screenpart_EventCell"
-                position: "0,0"
-                width: "$width/6"
-                height: "($height-206)/140*140"
+      - row:
+          - cell:
+              children:
+                - for:
+                    var: "$i"
+                    range: [0, 5]
+                    body:
+                      - include:
+                          file: "screenpart_PrimeCell"
+                          position: "$i*$width/6,0"
+                          width: "$width/6"
+                          height: "206"
+                          index: "$i"
+                - for:
+                    var: "$i"
+                    range: [0, 5]
+                    body:
+                      - widget:
+                          backgroundColorSelected: "$backgroundColorSelected"
+                          enableWrapAround: "1"
+                          foregroundColorSelected: "$foregroundColorSelected"
+                          itemCornerRadiusSelected: "$radius_item"
+                          position: "$i*$width/6,206"
+                          render: "Listbox"
+                          scrollbarMode: "showNever"
+                          size: "$width/6,($height-206)/140*140"
+                          source: "list$i"
+                          transparent: "1"
+                          children:
+                            - include:
+                                file: "screenpart_EventCell"
+                                position: "0,0"
+                                width: "$width/6"
+                                height: "($height-206)/140*140"

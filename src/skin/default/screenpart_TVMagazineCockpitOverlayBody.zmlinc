@@ -1,0 +1,21 @@
+# the content of the screen TVMagazineCockpit besides its body
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: ["*"]
+    body:
+      - row:
+          - cell:
+              children:
+                - widget:
+                    font: "$md_label_medium"
+                    halign: "right"
+                    name: "day_selector"
+                    position: "1280,2"
+                    size: "420,$window_header_height-2"
+                    transparent: "1"
+                    valign: "center"
+                    zPosition: "21"
