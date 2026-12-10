@@ -1,0 +1,30 @@
+screen:
+  backgroundColor: "md_transparent"
+  name: "TVMagazineCockpit"
+  resolution: "1920,1080"
+  children:
+    - include:
+        file: "screenpart_ScreenFull"
+        position: "0,0"
+        width: "$width"
+        height: "$height"
+        content: "screenpart_TVMagazineCockpitBody"
+    # the day selector in the header
+    - table:
+        width: "$width"
+        height: "$height"
+        columns: [420]
+        rows: [$window_header_height-2]
+        padding: "1280,0,2,0"
+        body:
+          - row:
+              - cell:
+                  children:
+                    - widget:
+                        font: "$md_label_medium"
+                        halign: "right"
+                        name: "day_selector"
+                        size: "e,e"
+                        transparent: "1"
+                        valign: "center"
+                        zPosition: "21"

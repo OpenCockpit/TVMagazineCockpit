@@ -1,0 +1,60 @@
+- param: {name: "width"}
+- param: {name: "height"}
+- table:
+    width: "$width"
+    height: "$height"
+    columns: ["*"]
+    rows: [206, "*"]
+    body:
+      # the prime time of six channels, side by side
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: ["$width/6", "$width/6", "$width/6", "$width/6", "$width/6", "$width/6"]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - for:
+                              var: "$i"
+                              range: [0, 5]
+                              body:
+                                - cell:
+                                    children:
+                                      - include:
+                                          file: "screenpart_PrimeCell"
+                                          position: "0,0"
+                                          width: "$width/6"
+                                          height: "e"
+                                          index: "$i"
+      # the events of these channels, a list a channel
+      - row:
+          - cell:
+              children:
+                - table:
+                    columns: ["$width/6", "$width/6", "$width/6", "$width/6", "$width/6", "$width/6"]
+                    rows: ["*"]
+                    body:
+                      - row:
+                          - for:
+                              var: "$i"
+                              range: [0, 5]
+                              body:
+                                - cell:
+                                    children:
+                                      - widget:
+                                          backgroundColorSelected: "$backgroundColorSelected"
+                                          enableWrapAround: "1"
+                                          foregroundColorSelected: "$foregroundColorSelected"
+                                          itemCornerRadiusSelected: "$radius_item"
+                                          render: "Listbox"
+                                          scrollbarMode: "showNever"
+                                          size: "$width/6,($height-206)/140*140"
+                                          source: "list$i"
+                                          transparent: "1"
+                                          children:
+                                            - include:
+                                                file: "screenpart_EventCell"
+                                                position: "0,0"
+                                                width: "$width/6"
+                                                height: "($height-206)/140*140"
