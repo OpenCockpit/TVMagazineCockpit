@@ -3,7 +3,7 @@
 - param: {name: "width"}
 - param: {name: "height"}
 - convert:
-    type: "COCTemplatedMultiContentEx"
+    type: "TemplatedMultiContent"
     cell:
       itemHeight: 140
       width: "$width"
