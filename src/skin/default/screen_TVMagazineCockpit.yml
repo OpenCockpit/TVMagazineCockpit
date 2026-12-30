@@ -5,8 +5,6 @@ screen:
   children:
     - include:
         file: "screenpart_ScreenFull"
-        position: "0,0"
-        size: "$width,$height"
         content: "screenpart_TVMagazineCockpitBody"
     # the day selector in the header
     - table:
@@ -22,7 +20,6 @@ screen:
                         font: "$md_label_medium"
                         halign: "right"
                         name: "day_selector"
-                        size: "e,e"
                         transparent: "1"
                         valign: "center"
                         zPosition: "21"

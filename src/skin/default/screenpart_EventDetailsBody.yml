@@ -31,7 +31,6 @@
                                 - widget:
                                     font: "$md_title_large"
                                     name: "title"
-                                    size: "e,e"
                                     transparent: "1"
                                     valign: "center"
                                     zPosition: "1"
@@ -43,7 +42,6 @@
                                 - widget:
                                     font: "$md_body_large"
                                     name: "subtitle"
-                                    size: "e,e"
                                     transparent: "1"
                                     valign: "center"
                                     zPosition: "1"
@@ -55,7 +53,7 @@
                                 - widget:
                                     font: "$md_body_large"
                                     name: "duration"
-                                    size: "300,e"
+                                    size: "300,100%"
                                     transparent: "1"
                                     valign: "center"
                                     zPosition: "1"
@@ -76,7 +74,6 @@
                                     cornerRadius: "$radius_poster"
                                     name: "programpix"
                                     scaleFlags: "scaleCenter"
-                                    size: "e,e"
       - row:
           - cell: {colspan: 3}
       - row:
@@ -87,5 +84,5 @@
                 - widget:
                     font: "$md_body_large"
                     name: "description"
-                    size: "e-4,e"
+                    size: "100%-4,100%"
                     transparent: "1"
