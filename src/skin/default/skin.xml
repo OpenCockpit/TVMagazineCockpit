@@ -50,7 +50,7 @@
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="TVMagazineCockpit" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="0" position="0,0" size="1920,1080" zPosition="-11"/>
 		<eLabel backgroundColor="md_surface" cornerRadius="14" position="2,62" size="1916,956" zPosition="-10"/>
-		<eLabel backgroundColor="md_surface_container_high" position="26,3" size="1748,60" zPosition="19"/>
+		<eLabel backgroundColor="md_surface_container_high" position="26,3" size="1748,59" zPosition="19"/>
 		<widget addon="ScreenHeader" backgroundColor="md_surface_container_high" connection="Image,Title,ScreenPath" pathFont="RobotoMedium;18" pathForegroundColor="md_primary" position="26,2" size="1748,60" titleFont="RobotoMedium;28" titleForegroundColor="md_primary" titleSingleFont="RobotoMedium;42" transparent="1" zPosition="20"/>
 		<widget backgroundColor="md_surface_container_low" font="RobotoMedium;36" foregroundColor="md_on_surface" halign="right" position="1774,2" render="Label" size="120,60" source="global.CurrentTime" transparent="1" valign="center" zPosition="20">
 			<convert type="ClockToText">Default</convert>
@@ -193,7 +193,7 @@
 	<screen backgroundColor="md_transparent" flags="wfNoBorder" name="EventDetails" position="fill" resolution="1920,1080">
 		<eLabel backgroundColor="md_surface_container_high" cornerRadius="16" position="96,54" size="1728,972" zPosition="-11"/>
 		<eLabel backgroundColor="md_surface" cornerRadius="14" position="98,116" size="1724,848" zPosition="-10"/>
-		<eLabel backgroundColor="md_surface_container_high" position="122,57" size="1556,60" zPosition="19"/>
+		<eLabel backgroundColor="md_surface_container_high" position="122,57" size="1556,59" zPosition="19"/>
 		<widget addon="ScreenHeader" backgroundColor="md_surface_container_high" connection="Image,Title,ScreenPath" pathFont="RobotoMedium;18" pathForegroundColor="md_primary" position="122,56" size="1556,60" titleFont="RobotoMedium;28" titleForegroundColor="md_primary" titleSingleFont="RobotoMedium;42" transparent="1" zPosition="20"/>
 		<widget backgroundColor="md_surface_container_low" font="RobotoMedium;36" foregroundColor="md_on_surface" halign="right" position="1678,56" render="Label" size="120,60" source="global.CurrentTime" transparent="1" valign="center" zPosition="20">
 			<convert type="ClockToText">Default</convert>
